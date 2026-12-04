@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sony Moments Studio | Wedding Photography</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">Sony Moments Studio</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Every Moment Deserves To Be Remembered</h1>
+      <p>Indian wedding photography and cinematography.</p>
+      <a class="button" href="#contact">Reserve Your Date</a>
+    </section>
+
+    <section id="gallery">
+      <h2>Our Stories</h2>
+      <!-- Replace each div with: <img src="images/photo1.jpg" alt="Describe the photo"> -->
+      <div class="grid">
+        <div class="photo">Haldi</div>
+        <div class="photo">Mehendi</div>
+        <div class="photo">Wedding</div>
+        <div class="photo">Reception</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Send an Enquiry</h2>
+      <form id="form" novalidate>
+        <label>Your name <input name="name" autocomplete="name"></label>
+        <label>Phone number <input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Wedding date <input name="date" type="date"></label>
+        <button class="button" type="submit">Send Enquiry</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
